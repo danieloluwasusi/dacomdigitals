@@ -413,7 +413,7 @@ footer{background:var(--navy2);color:rgba(255,255,255,.55)}
       <li><a onclick="go('contact')" id="nl-contact">Contact</a></li>
     </ul>
     <div class="nav-r">
-      <button class="btn-enroll" onclick="openModal()">Enroll Now</button>
+      <button class="btn-enroll" onclick="enrollFor()">Enroll Now</button>
     </div>
     <div class="ham" id="ham" onclick="toggleNav()"><span></span><span></span><span></span></div>
   </div>
@@ -429,7 +429,7 @@ footer{background:var(--navy2);color:rgba(255,255,255,.55)}
         <h1 class="hero-h1">Become a <span class="accent">Certified</span><br>Data Analyst<br>in <span class="underlined">12 Weeks</span></h1>
         <p class="hero-p">Master Data Analytics with Excel, SQL, Power BI and AI. Live online training led by a certified practitioner. Enroll from anywhere in Africa and beyond.</p>
         <div class="hero-acts">
-          <button class="btn-n btn-xl" onclick="openModal()">Start Your Data Career</button>
+          <button class="btn-n btn-xl" onclick="enrollFor()">Start Your Data Career</button>
           <button class="btn-s btn-xl" onclick="document.querySelector('.lead-sec').scrollIntoView({behavior:'smooth'})">Free Info Session</button>
         </div>
         <div class="sproof">
@@ -646,7 +646,7 @@ footer{background:var(--navy2);color:rgba(255,255,255,.55)}
             <div class="cred-item"><span class="cred-icon">&#129309;</span><div class="cred-text"><strong>Personal Mentorship</strong> &mdash; Daniel leads every live session on Google Meet, providing direct, personalized guidance throughout.</div></div>
           </div>
           <div style="display:flex;gap:.75rem;flex-wrap:wrap">
-            <button class="btn-n" onclick="openModal()">Train With Daniel</button>
+            <button class="btn-n" onclick="enrollFor()">Train With Daniel</button>
             <button class="btn-s" onclick="openWA()">Chat on WhatsApp</button>
           </div>
         </div>
@@ -773,42 +773,42 @@ footer{background:var(--navy2);color:rgba(255,255,255,.55)}
             <div class="price-country">Nigeria</div>
             <div class="price-amount">60,000 NGN</div>
             <div class="price-currency">Nigerian Naira</div>
-            <button class="enroll-btn" onclick="openModal('Nigeria - 60,000 Naira','NGN','6000000')">Enroll Now</button>
+            <button class="enroll-btn" onclick="enrollFor('Nigeria - 60,000 Naira','NGN','6000000')">Enroll Now</button>
           </div>
           <div class="price-card featured">
             <div class="price-flag">&#127464;&#127474;</div>
             <div class="price-country">Cameroon</div>
             <div class="price-amount">30,000 CFA</div>
             <div class="price-currency">CFA Franc</div>
-            <button class="enroll-btn" onclick="openModal('Cameroon - 30,000 CFA','XAF','3000000')">Enroll Now</button>
+            <button class="enroll-btn" onclick="enrollFor('Cameroon - 30,000 CFA','XAF','3000000')">Enroll Now</button>
           </div>
           <div class="price-card">
             <div class="price-flag">&#127468;&#127469;</div>
             <div class="price-country">Ghana</div>
             <div class="price-amount">700 GHC</div>
             <div class="price-currency">Ghanaian Cedi</div>
-            <button class="enroll-btn" onclick="openModal('Ghana - 700 GHC','GHS','60000')">Enroll Now</button>
+            <button class="enroll-btn" onclick="enrollFor('Ghana - 700 GHC','GHS','60000')">Enroll Now</button>
           </div>
           <div class="price-card">
             <div class="price-flag">&#127487;&#127474;</div>
             <div class="price-country">Zambia</div>
             <div class="price-amount">1,500 ZMW</div>
             <div class="price-currency">Zambian Kwacha</div>
-            <button class="enroll-btn" onclick="openModal('Zambia - 1,500 ZMW','ZMW','150000')">Enroll Now</button>
+            <button class="enroll-btn" onclick="enrollFor('Zambia - 1,500 ZMW','ZMW','150000')">Enroll Now</button>
           </div>
           <div class="price-card">
             <div class="price-flag">&#127473;&#127479;</div>
             <div class="price-country">Liberia</div>
             <div class="price-amount">13,000 LRD</div>
             <div class="price-currency">Liberian Dollar</div>
-            <button class="enroll-btn" onclick="openModal('Liberia - 13,000 LRD','LRD','13000')">Enroll Now</button>
+            <button class="enroll-btn" onclick="enrollFor('Liberia - 13,000 LRD','LRD','13000')">Enroll Now</button>
           </div>
           <div class="price-card">
             <div class="price-flag">&#127475;&#127462;</div>
             <div class="price-country">Namibia</div>
             <div class="price-amount">N$1,200</div>
             <div class="price-currency">Namibian Dollar</div>
-            <button class="enroll-btn" onclick="openModal('Namibia - N$1,200','NAD','1200')">Enroll Now</button>
+            <button class="enroll-btn" onclick="enrollFor('Namibia - N$1,200','NAD','1200')">Enroll Now</button>
           </div>
         </div>
         <div style="text-align:center;margin-top:1.25rem;font-size:.8rem;color:var(--ink3)">
@@ -976,12 +976,12 @@ footer{background:var(--navy2);color:rgba(255,255,255,.55)}
         <li><a onclick="go('contact')">Contact</a></li>
       </ul></div>
       <div class="foot-col"><h5>Enroll</h5><ul>
-        <li><a onclick="openModal('Nigeria - 60,000 Naira','NGN','6000000')">Nigeria - 60,000 Naira</a></li>
-        <li><a onclick="openModal('Cameroon - 30,000 CFA','XAF','3000000')">Cameroon - 30,000 CFA</a></li>
-        <li><a onclick="openModal('Ghana - 700 GHC','GHS','60000')">Ghana - 700 GHC</a></li>
-        <li><a onclick="openModal('Zambia - 1,500 ZMW','ZMW','150000')">Zambia - 1,500 ZMW</a></li>
-        <li><a onclick="openModal('Liberia - 13,000 LRD','LRD','13000')">Liberia - 13,000 LRD</a></li>
-        <li><a onclick="openModal('Namibia - N$1,200','NAD','1200')">Namibia - N$1,200</a></li>
+        <li><a onclick="enrollFor('Nigeria - 60,000 Naira','NGN','6000000')">Nigeria - 60,000 Naira</a></li>
+        <li><a onclick="enrollFor('Cameroon - 30,000 CFA','XAF','3000000')">Cameroon - 30,000 CFA</a></li>
+        <li><a onclick="enrollFor('Ghana - 700 GHC','GHS','60000')">Ghana - 700 GHC</a></li>
+        <li><a onclick="enrollFor('Zambia - 1,500 ZMW','ZMW','150000')">Zambia - 1,500 ZMW</a></li>
+        <li><a onclick="enrollFor('Liberia - 13,000 LRD','LRD','13000')">Liberia - 13,000 LRD</a></li>
+        <li><a onclick="enrollFor('Namibia - N$1,200','NAD','1200')">Namibia - N$1,200</a></li>
         <li><a onclick="go('contact')">Other Countries</a></li>
         <li><a onclick="openWA()">WhatsApp Us</a></li>
       </ul></div>
@@ -992,35 +992,6 @@ footer{background:var(--navy2);color:rgba(255,255,255,.55)}
     </div>
   </div>
 </footer>
-
-<div class="modal-bg" id="modal">
-  <div class="modal">
-    <button class="modal-x" onclick="closeModal()">X</button>
-    <div class="modal-ic">&#127891;</div>
-    <h3>Enroll &mdash; <span id="mCN" style="color:var(--blue)">Dacom Digital Solutions</span></h3>
-    <div style="background:var(--gold-l);border:1px solid var(--gold);border-radius:var(--r2);padding:.45rem .85rem;font-size:.78rem;color:#8a5a00;font-weight:600;margin-bottom:.75rem;text-align:center">📅 Registration Open — Cohort Starts 17th October 2026</div>
-    <p>Secure your spot in our 12-week programme. Starts 17th October 2026.</p>
-    <div class="fg"><label>Full Name</label><input id="enrollName" placeholder="Your full name"></div>
-    <div class="fg"><label>Email Address</label><input type="email" id="enrollEmail" placeholder="you@example.com"></div>
-    <div class="fg"><label>Phone Number</label><input type="tel" id="enrollPhone" placeholder="+234 800 000 0000"></div>
-    <div class="fg"><label>Country</label>
-      <select id="enrollCountry" onchange="updateEnrollPrice()">
-        <option value="">— Select your country —</option>
-        <option value="NG">Nigeria</option>
-        <option value="GH">Ghana</option>
-        <option value="CM">Cameroon</option>
-        <option value="ZM">Zambia</option>
-        <option value="LR">Liberia</option>
-        <option value="NA">Namibia</option>
-        <option value="OTHER">Other (contact us)</option>
-      </select>
-    </div>
-    <div id="enrollPriceBox" style="display:none;background:var(--green-l);border:1px solid var(--green);border-radius:var(--r2);padding:.55rem .85rem;font-size:.82rem;font-weight:700;color:#065f46;text-align:center;margin-bottom:.5rem"></div>
-    <div id="enrollWhatsappBox" style="display:none;background:var(--gold-l);border:1px solid var(--gold);border-radius:var(--r2);padding:.55rem .85rem;font-size:.8rem;color:#8a5a00;text-align:center;margin-bottom:.5rem">We'll reach out to you on WhatsApp to complete your enrollment. 👇<br><button class="btn-n" style="margin-top:.5rem;width:100%;justify-content:center" onclick="waEnroll()">Chat on WhatsApp</button></div>
-    <button id="enrollPayBtn" class="btn-n" style="width:100%;justify-content:center;margin-top:.5rem;display:none" onclick="confirmEnroll()">Pay with Flutterwave →</button>
-    <div style="margin-top:.75rem;font-size:.72rem;color:var(--ink3);text-align:center">Secure &middot; 300+ students enrolled before you</div>
-  </div>
-</div>
 
 <div class="toast" id="toast"></div>
 
@@ -1157,150 +1128,16 @@ function openWA() {
   window.open('https://wa.me/2349113578740?text=' + msg, '_blank');
 }
 
-var _modalCurrency = 'NGN';
-var _modalAmount = 7000000;
-var _selectedPayMethod = '';
-
-function openModal(plan, currency, amount) {
-  var el = document.getElementById('mCN');
-  if (el) el.textContent = plan || 'Dacom Digital Solutions';
-  _modalCurrency = currency || 'NGN';
-  _modalAmount = parseInt(amount) || 7000000;
-  document.getElementById('modal').classList.add('open');
-}
-
-var _countryPricing = {
-  'NG': { currency: 'NGN', amount: 6000000, label: '₦60,000 NGN', kobo: true },
-  'GH': { currency: 'GHS', amount: 700, label: 'GHS 700', kobo: false },
-  'CM': { currency: 'XAF', amount: 30000, label: 'XAF 30,000', kobo: false },
-  'ZM': { currency: 'ZMW', amount: 1500, label: 'ZMW 1,500', kobo: false },
-  'LR': { currency: 'LRD', amount: 13000, label: 'LRD 13,000', kobo: false },
-  'NA': { currency: 'NAD', amount: 1200, label: 'N$1,200 NAD', kobo: false },
-};
-
-function updateEnrollPrice() {
-  var country = document.getElementById('enrollCountry').value;
-  var priceBox = document.getElementById('enrollPriceBox');
-  var waBox = document.getElementById('enrollWhatsappBox');
-  var payBtn = document.getElementById('enrollPayBtn');
-
-  if (!country) {
-    priceBox.style.display = 'none';
-    waBox.style.display = 'none';
-    payBtn.style.display = 'none';
-    return;
-  }
-
-  if (country === 'OTHER') {
-    priceBox.style.display = 'none';
-    waBox.style.display = 'block';
-    payBtn.style.display = 'none';
-    return;
-  }
-
-  var pricing = _countryPricing[country];
-  _modalCurrency = pricing.currency;
-  _modalAmount = pricing.amount;
-  priceBox.textContent = '💰 Your price: ' + pricing.label;
-  priceBox.style.display = 'block';
-  waBox.style.display = 'none';
-  payBtn.style.display = 'flex';
-}
-
-function waEnroll() {
-  var n = document.getElementById('enrollName').value.trim();
-  var e = document.getElementById('enrollEmail').value.trim();
-  var p = document.getElementById('enrollPhone').value.trim();
-  var country = document.getElementById('enrollCountry').value;
-  var plan = document.getElementById('mCN').textContent;
-  sendToBackend({
-    formType: 'Enrollment',
-    name: n,
-    email: e,
-    phone: p,
-    country: country,
-    plan: plan,
-    amount: '',
-    currency: ''
-  });
-  var msg = encodeURIComponent("Hi Dacom Digital Solutions! I want to enroll in the 12-week Data Analysis programme.\n\nName: " + (n||'Not provided') + "\nEmail: " + (e||'Not provided') + "\nPhone: " + (p||'Not provided') + "\nPlan: " + plan + "\n\nPlease guide me on payment.");
-  window.open('https://wa.me/2349113578740?text=' + msg, '_blank');
-  closeModal();
-}
-
-function confirmEnroll() {
-  var n = document.getElementById('enrollName').value.trim();
-  var e = document.getElementById('enrollEmail').value.trim();
-  var p = document.getElementById('enrollPhone').value.trim();
-  var country = document.getElementById('enrollCountry').value;
-  var plan = document.getElementById('mCN').textContent;
-  if (!n) { showToast('Please enter your name'); return; }
-  if (!e || e.indexOf('@') === -1) { showToast('Please enter a valid email'); return; }
-  if (!p) { showToast('Please enter your phone number'); return; }
-  if (!country) { showToast('Please select your country'); return; }
-
-  var pricing = _countryPricing[country];
-  var amount = pricing.kobo ? pricing.amount / 100 : pricing.amount;
-
-  sendToBackend({
-    formType: 'Enrollment',
-    name: n,
-    email: e,
-    phone: p,
-    country: country,
-    plan: plan,
-    amount: amount,
-    currency: pricing.currency
-  });
-
-  FlutterwaveCheckout({
-      public_key: 'FLWPUBK-e3626b60a25e0acd00eb8e409c7dad39-X',
-      tx_ref: 'DACOM-FLW-' + Date.now(),
-      amount: amount,
-      currency: pricing.currency,
-      payment_options: 'card, banktransfer, ussd, mobilemoney',
-      customer: {
-        email: e,
-        name: n,
-        phone_number: p,
-      },
-      customizations: {
-        title: 'Dacom Digital Solutions',
-        description: 'Enrollment: ' + plan,
-        logo: '',
-      },
-      callback: function(response) {
-        closeModal();
-        if (response.status === 'successful') {
-          showToast('Payment successful! Ref: ' + response.transaction_id + '. Check your email for next steps.');
-        } else {
-          showToast('Payment was not completed. Please try again.');
-        }
-      },
-      onclose: function() {
-        showToast('Payment window closed. Try again.');
-      }
-    });
-}
-
-function closeModal() {
-  document.getElementById('modal').classList.remove('open');
-  _selectedPayMethod = '';
-  var fields = ['enrollName','enrollEmail','enrollPhone'];
-  fields.forEach(function(id) { var el = document.getElementById(id); if (el) el.value = ''; });
-  var sel = document.getElementById('enrollCountry'); if (sel) sel.value = '';
-  var pb = document.getElementById('enrollPriceBox'); if (pb) pb.style.display = 'none';
-  var wb = document.getElementById('enrollWhatsappBox'); if (wb) wb.style.display = 'none';
-  var btn = document.getElementById('enrollPayBtn'); if (btn) btn.style.display = 'none';
-}
-
-function selPay(el, method) {
-  var opts = document.querySelectorAll('.popt');
-  for (var i = 0; i < opts.length; i++) {
-    opts[i].classList.remove('on');
-  }
-  el.classList.add('on');
-  _selectedPayMethod = method || '';
+// Enrollment now happens on its own page (enrollment/) rather than an inline modal.
+// Clicking any "Enroll" button/link sends the visitor there, carrying the selected
+// plan/currency/amount as query params so the enrollment page can pre-fill itself.
+function enrollFor(plan, currency, amount) {
+  var params = new URLSearchParams();
+  if (plan) params.set('plan', plan);
+  if (currency) params.set('currency', currency);
+  if (amount) params.set('amount', amount);
+  var qs = params.toString();
+  window.location.href = 'enrollment/' + (qs ? '?' + qs : '');
 }
 
 </script>
