@@ -1,0 +1,6 @@
+<svg class="logo-mark" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="18" cy="18" r="16" stroke="#1a2d5a" stroke-width="2.5" fill="none"/>
+        <path d="M12 10 L12 26 Q12 26 20 26 Q26 26 26 18 Q26 10 20 10 Z" fill="#1a2d5a"/>
+        <rect x="14.5" y="13" width="2.5" height="10" rx="1.2" fill="white"/>
+        <rect x="14.5" y="13" width="8" height="2.5" rx="1.2" fill="white"/>
+      </svg>
