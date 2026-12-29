@@ -8,7 +8,7 @@ gtag("js",new Date());gtag("config","G-8JT7QNJGCY");
 document.head.appendChild(tag);
 const prices={ZM:{amount:"ZMW 1,500",country:"Zambia",currency:"ZMW",value:1500},NG:{amount:"NGN 70,000",country:"Nigeria",currency:"NGN",value:70000},GH:{amount:"GHS 700",country:"Ghana",currency:"GHS",value:700},CM:{amount:"XAF 35,000",country:"Cameroon",currency:"XAF",value:35000},LR:{amount:"LRD 13,000",country:"Liberia",currency:"LRD",value:13000},NA:{amount:"NAD 1,200",country:"Namibia",currency:"NAD",value:1200},OTHER:{amount:"Contact us",country:"Other country",note:"Request local pricing."}};
 const country=document.getElementById("country"),price=document.getElementById("price"),note=document.getElementById("price-note"),pricingNote=document.getElementById("pricing-note");
-function updatePrice(){const p=prices[country.value];price.textContent=p.amount;note.textContent=country.value==="OTHER"?"Custom local pricing":"Full programme fee";pricingNote.textContent=p.note||"Starts 20 February 2027 · Online"}
+function updatePrice(){const p=prices[country.value];price.textContent=p.amount;note.textContent=country.value==="OTHER"?"Custom local pricing":"Full programme fee";pricingNote.textContent=p.note||"Starts 20 February 2027 · Online";const link=document.getElementById("enrollment-link");if(link)link.href="/enrollment/?country="+encodeURIComponent(country.value)}
 if(country){country.addEventListener("change", updatePrice);updatePrice();}
 const target = new Date("2027-02-20T00:00:00+01:00").getTime();
 function updateCountdown(){const diff=Math.max(0,target-Date.now());let remaining=Math.floor(diff/1000);const values={days:Math.floor(remaining/86400),hours:Math.floor((remaining%86400)/3600),minutes:Math.floor((remaining%3600)/60),seconds:remaining%60};for(const [name,value] of Object.entries(values)){document.getElementById(name).textContent=String(value).padStart(2,"0")}if(diff===0)document.getElementById("countdown-title").textContent="The cohort start date has arrived"}
@@ -78,7 +78,7 @@ document.getElementById("close-result").addEventListener("click",()=>dia.close()
 const params=new URLSearchParams(location.search);
 if(country&&params.get("enrol")==="1"){
  if(prices[params.get("country")]){country.value=params.get("country");updatePrice()}
- const button=document.querySelector("[data-dialog=enrol]");if(button)openDialog(button)
+ location.replace("/enrollment/?country="+encodeURIComponent(country.value))
 }
 const story=document.getElementById("story-dialog"),storyImg=document.getElementById("story-image");
 document.querySelectorAll("[data-story]").forEach(b=>b.addEventListener("click",()=>{storyImg.src="/testimonial-"+b.dataset.story+".webp";story.showModal()}));
