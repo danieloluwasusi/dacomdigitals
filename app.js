@@ -1,4 +1,11 @@
 (() => {
+// Preserve the analytics property configured on Dacom's original site.
+const tag=document.createElement("script");
+tag.async=true;tag.src="https://www.googletagmanager.com/gtag/js?id=G-8JT7QNJGCY";
+window.dataLayer=window.dataLayer||[];
+function gtag(){window.dataLayer.push(arguments)}
+gtag("js",new Date());gtag("config","G-8JT7QNJGCY");
+document.head.appendChild(tag);
 const prices={ZM:{amount:"ZMW 1,500",country:"Zambia",currency:"ZMW",value:1500},NG:{amount:"NGN 70,000",country:"Nigeria",currency:"NGN",value:70000},GH:{amount:"GHS 700",country:"Ghana",currency:"GHS",value:700},CM:{amount:"XAF 35,000",country:"Cameroon",currency:"XAF",value:35000},LR:{amount:"LRD 13,000",country:"Liberia",currency:"LRD",value:13000},NA:{amount:"NAD 1,200",country:"Namibia",currency:"NAD",value:1200},OTHER:{amount:"Contact us",country:"Other country",note:"Request local pricing."}};
 const country=document.getElementById("country"),price=document.getElementById("price"),note=document.getElementById("price-note"),pricingNote=document.getElementById("pricing-note");
 function updatePrice(){const p=prices[country.value];price.textContent=p.amount;note.textContent=country.value==="OTHER"?"Custom local pricing":"Full programme fee";pricingNote.textContent=p.note||"Starts 20 February 2027 · Online"}
