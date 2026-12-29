@@ -1,4 +1,9 @@
 (() => {
+// Keep previously shared .html links functional while presenting clean URLs.
+if(/^\/(business-solutions|academy|about|impact|contact)\.html$/.test(location.pathname)){
+ history.replaceState(history.state,"",location.pathname.replace(/\.html$/,"")+location.search+location.hash);
+}
+
 // Preserve the analytics property configured on Dacom's original site.
 const tag=document.createElement("script");
 tag.async=true;tag.src="https://www.googletagmanager.com/gtag/js?id=G-8JT7QNJGCY";
